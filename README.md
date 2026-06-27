@@ -12,6 +12,7 @@
 |---|---|
 | 24082010089 | Hizkia Triputra Gultom |
 | 24082010076 | Andrey Parinding |
+| 24082010075 | Habibi Irfan Bayu |
 
 
 ---
