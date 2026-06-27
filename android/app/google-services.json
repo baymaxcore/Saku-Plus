@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "935313161972",
+    "project_id": "manajemen-keungan",
+    "storage_bucket": "manajemen-keungan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935313161972:android:7c965cfed67f957da128a1",
+        "android_client_info": {
+          "package_name": "com.example.manajemen_keuangan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935313161972-cj5spkist0na55v42phcul1epnkvfdjr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBF26yqtCLMqK76zuoqOWrfLEdT0bOuAG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935313161972-cj5spkist0na55v42phcul1epnkvfdjr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
